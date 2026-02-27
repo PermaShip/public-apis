@@ -8,6 +8,17 @@ community build applications and use free, public APIs quickly and easily. Pull 
 >
 > Thanks for understanding! :)
 
+## Submission Requirements
+
+Before opening a Pull Request, confirm your submission meets **all** of the following requirements:
+
+- The API has full, free access or at least a free tier — it must NOT require purchasing a device or service
+- The API name does not end with `API` (e.g., use `Blockchain` not `Blockchain API`)
+- The API has proper documentation
+- All commits are [squashed][squash-link] into a single commit before opening the PR
+
+PRs that do not meet these requirements will not be accepted.
+
 ## Formatting
 
 Current API entry format:

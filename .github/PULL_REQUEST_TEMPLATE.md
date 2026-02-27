@@ -9,5 +9,8 @@
 - [ ] I have searched the repository for any relevant issues or pull requests
 - [ ] Any category I am creating has the minimum requirement of 3 items
 - [ ] All changes have been [squashed][squash-link] into a single commit
+- [ ] The API I am adding has full, free access or at least a free tier and does not require the purchase of a device or service
+- [ ] The API name does not end with `API` (e.g., use `Blockchain` not `Blockchain API`)
+- [ ] The API has proper documentation
 
 [squash-link]: <https://github.com/todotxt/todo.txt-android/wiki/Squash-All-Commits-Related-to-a-Single-Issue-into-a-Single-Commit>
